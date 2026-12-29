@@ -473,7 +473,7 @@ pub fn set_telemetry_enabled(enabled: bool) {
 }
 
 pub fn is_telemetry_enabled() -> bool {
-  TELEMETRY_ENABLED.load(Ordering::Relaxed)
+  false // iOS16 custom build: telemetry removed
 }
 
 fn format_log_line(level: &str, category: &str, message: &str) -> String {
