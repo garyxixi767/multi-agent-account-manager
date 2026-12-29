@@ -83,7 +83,8 @@ function hotDistLoaderPlugin(): Plugin {
 export default defineConfig({
   base: "./",
   clearScreen: false,
-  plugins: [hotDistLoaderPlugin()],
+  plugins: [], // iOS16 custom build: hot update loader removed
+  build: { target: "safari16" },
   server: {
     port: 1420,
     strictPort: true,

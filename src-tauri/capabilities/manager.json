@@ -6,6 +6,7 @@
   "webviews": ["manager"],
   "permissions": [
     "core:event:allow-listen",
+    "notification:allow-is-permission-granted",
     "core:event:allow-unlisten",
     "allow-get-manager-state",
     "allow-mark-manager-ui-painted",
